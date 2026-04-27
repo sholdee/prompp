@@ -130,7 +130,7 @@ def _third_party_deps_impl(_ctx):
 
     git_repository(
         name = "snappy",
-        commit = "27f34a580be4a3becf5f8c0cba13433f53c21337",
+        commit = "6281a07b7e08629884ec93a89fea6e05c62e599c",
         patches = [
             Label("//third_party/patches/snappy:0001-svacer_fixes.patch"),
         ],
